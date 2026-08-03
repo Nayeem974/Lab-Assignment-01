@@ -1,95 +1,111 @@
-# Lab-Assignment-01
-# Simulation and Modeling Lab – Assignment 01
+# CSE 413 – Simulation & Modeling Lab
+## Lab Assignment 01
 
-This repository contains the solutions for **Simulation and Modeling Lab – Assignment 01** developed using **Python**, **NumPy**, **SymPy**, **Matplotlib**, and **Seaborn**.
+This repository contains the implementation of **Lab Assignment 01** for **CSE 413: Simulation & Modeling Lab**.
 
-## Course Information
+The notebook demonstrates the use of **NumPy**, **SymPy**, **Matplotlib**, and **Seaborn** to perform mathematical computations, matrix operations, vector manipulations, random number generation, and basic data visualization.
 
-- **Course:** Simulation and Modeling Lab
+---
+
+## 📌 Course Information
+
+- **Course Title:** Simulation & Modeling Lab
 - **Course Code:** CSE 413
-- **Academic Level/Term:** 4/1
-- **Instructor:** Audity Ghosh
+- **Course Teacher:** Audity Ghosh
+- **Department:** Computer Science & Engineering
 - **University:** University of Information Technology and Sciences (UITS)
 
-## Student Information
+---
+
+## 👨‍🎓 Student Information
 
 - **Name:** Zannatul Nayem
+- **Section:** B1
 - **Lab Assignment:** 01
 
-## Objectives
+---
 
-The notebook demonstrates the use of NumPy and related scientific computing libraries to perform:
+## 📖 About This Lab
 
-- Scalar operations
-- Mathematical built-in functions
-- Matrix operations
-- Vector operations
-- Sorting techniques
-- Random number generation
-- Data visualization using Seaborn
+Simulation and Modeling combines mathematical models with computational techniques to analyze the behavior of real-world systems. This laboratory introduces the fundamental scientific computing tools used throughout the course.
 
-## Topics Covered
+This assignment focuses on performing numerical computations using Python and NumPy while developing familiarity with matrix operations, vector manipulation, mathematical functions, and visualization techniques.
 
-### 1. Required Libraries
+---
+
+## 🎯 Learning Objectives
+
+By completing this lab, students will be able to:
+
+- Understand NumPy arrays and matrices
+- Apply mathematical functions on scalars and matrices
+- Perform vector operations efficiently
+- Generate random numbers
+- Visualize numerical data using Seaborn
+- Develop problem-solving skills using Python
+
+---
+
+## 📚 Topics Covered
+
+### 1. Python Scientific Libraries
 
 - NumPy
 - SymPy
 - Matplotlib
 - Seaborn
 
-### 2. Scalar & Built-in Functions
+### 2. Scalar Mathematical Functions
 
-Applied various mathematical functions on scalar values and arrays, including:
+Implemented various mathematical operations including:
 
-- Trigonometric functions
-  - `sin()`
-  - `cos()`
-  - `tan()`
-  - `arcsin()`
-  - `arccos()`
-  - `arctan()`
-- Exponential
+- Sine
+- Cosine
+- Tangent
+- Inverse Trigonometric Functions
+- Exponential Function
 - Logarithm
-- Absolute value
+- Absolute Value
 
 ### 3. Matrix Operations
 
-Implemented the same mathematical operations for:
+Performed mathematical computations on:
 
 - 2 × 2 Matrix
 - 3 × 2 Matrix
 
-### 4. Vector Functions
+### 4. Vector Operations
 
-Performed common vector operations such as:
+Implemented:
 
 - Maximum value
 - Minimum value
-- Index of maximum element
-- Index of minimum element
-- Length
-- Ascending sorting
-- Descending sorting
+- Maximum index
+- Minimum index
 - Sum
 - Product
+- Ascending sorting
+- Descending sorting
 
-### 5. Floating Point Matrix
+### 5. Floating-Point Matrix
 
-Implemented sorting operations on a floating-point matrix.
+- Sorting floating-point matrices
 
-### 6. Bonus Task
+### 6. Random Number Generation
 
-Generated random floating-point numbers using:
+Generated floating-point random numbers using:
 
 ```python
-np.random.uniform()
+numpy.random.uniform()
 ```
 
-Visualized the generated values using a **Seaborn Heatmap**.
+### 7. Data Visualization
+
+Created a heatmap visualization using **Seaborn**.
 
 ---
 
-## Project Structure
+## 📂 Repository Structure
 
 ```
 .
@@ -97,7 +113,9 @@ Visualized the generated values using a **Seaborn Heatmap**.
 └── README.md
 ```
 
-## Requirements
+---
+
+## ⚙️ Requirements
 
 Install the required Python packages:
 
@@ -105,21 +123,17 @@ Install the required Python packages:
 pip install numpy sympy matplotlib seaborn
 ```
 
-## Running the Notebook
+---
 
-1. Clone the repository.
+## ▶️ Running the Notebook
 
-```bash
-git clone <repository-url>
-```
-
-2. Navigate to the project directory.
+Clone the repository:
 
 ```bash
-cd <repository-folder>
+git clone https://github.com/your-username/your-repository.git
 ```
 
-3. Open the notebook.
+Open the notebook using Jupyter Notebook:
 
 ```bash
 jupyter notebook
@@ -127,20 +141,31 @@ jupyter notebook
 
 or upload it to **Google Colab**.
 
-## Learning Outcomes
+---
 
-After completing this lab, students will be able to:
+## 📈 Expected Outcome
 
-- Perform numerical computations using NumPy.
-- Apply mathematical functions to arrays and matrices.
-- Manipulate vectors and matrices efficiently.
-- Generate random numerical data.
-- Visualize data using Seaborn heatmaps.
+After completing this assignment, students will gain practical experience in:
 
-## Author
+- Scientific computing with Python
+- Matrix and vector manipulation
+- Numerical analysis
+- Random number generation
+- Data visualization
+- Basic simulation techniques
+
+---
+
+## 👤 Author
 
 **Zannatul Nayem**
 
-Department of Computer Science and Engineering (CSE)
+Department of Computer Science & Engineering
 
 University of Information Technology and Sciences (UITS)
+
+---
+
+## 📜 License
+
+This repository is created for academic purposes as part of **CSE 413 – Simulation & Modeling Lab** at **UITS**.
