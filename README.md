@@ -21,8 +21,8 @@ The notebook demonstrates the use of **NumPy**, **SymPy**, **Matplotlib**, and *
 
 - **Name:** Zannatul Nayem
 - **Section:** B1
+- **ID:** 0432320005101063
 - **Lab Assignment:** 01
-
 ---
 
 ## 📖 About This Lab
